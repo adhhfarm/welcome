@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>HHFARM</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      width: 810px;
+      height: 443px;
+      background-color: #ffffff;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .header img {
+      height: 40px;
+      margin-right: 10px;
+    }
+    .header h1 {
+      font-size: 28px;
+      color: #2e7d32;
+      margin: 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .card {
+      background-color: #a5d6a7;
+      border-radius: 8px;
+      padding: 10px;
+      position: relative;
+      height: 100px;
+      overflow: hidden;
+      transition: background-color 0.3s;
+      text-decoration: none;
+      color: #1b5e20;
+    }
+    .card:hover {
+      background-color: #81c784;
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 16px;
+    }
+    .card .icon {
+      font-size: 20px;
+      margin-right: 5px;
+    }
+    .card .plus {
+      position: absolute;
+      top: 5px;
+      right: 10px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .description {
+      display: none;
+      font-size: 12px;
+      margin-top: 5px;
+    }
+    @media (max-width: 850px) {
+      .container {
+        width: 100%;
+        height: auto;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <script>
+    function toggleDescription(id) {
+      const desc = document.getElementById(id);
+      desc.style.display = desc.style.display === 'none' ? 'block' : 'none';
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="UploadedImage0.jpg" alt="Logo">
+      <h1>HHFARM</h1>
+    </div>
+    <div class="grid">
+      <a href="#" class="card">
+        <div class="plus" onclick="event.preventDefault(); toggleDescription('desc1')">+</div>
+        <h3><span class="icon">📅</span> Team Updates</h3>
+        <div id="desc1" class="description">Thông tin cập nhật từ các nhóm làm việc.</div>
+      </a>
+      <a href="#" class="card">
+        <div class="plus" onclick="event.preventDefault(); toggleDescription('desc2')">+</div>
+        <h3><span class="icon">📄</span> Employee Handbook</h3>
+        <div id="desc2" class="description">Sổ tay nhân viên và quy định nội bộ.</div>
+      </a>
+      <a href="#" class="card">
+        <div class="plus" onclick="event.preventDefault(); toggleDescription('desc3')">+</div>
+        <h3><span class="icon">📊</span> Project Reports</h3>
+        <div id="desc3" class="description">Báo cáo tiến độ và kết quả dự án.</div>
+      </a>
+      <a href="#" class="card">
+        <div class="plus" onclick="event.preventDefault(); toggleDescription('desc4')">+</div>
+        <h3><span class="icon">👤</span> Hiring</h3>
+        <div id="desc4" class="description">Thông tin tuyển dụng và cơ hội nghề nghiệp.</div>
+      </a>
+      <a href="#" class="card">
+        <div class="plus" onclick="event.preventDefault(); toggleDescription('desc5')">+</div>
+        <h3><span class="icon">📹📄</span> Annual Report</h3>
+        <div id="desc5" class="description">Báo cáo tổng kết năm của công ty.</div>
+      </a>
+      <a href="#" class="card">
+        <div class="plus" onclick="event.preventDefault(); toggleDescription('desc6')">+</div>
+        <h3><span class="icon">💡</span> New Products</h3>
+        <div id="desc6" class="description">Sản phẩm mới và ý tưởng sáng tạo.</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
